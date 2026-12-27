@@ -1,0 +1,6 @@
+Sensor,Healthy Min,Healthy Max
+Torque [Nm],23.6,55.0
+Rotational speed [rpm],1339.0,1864.0
+Tool wear [min],10.0,204.0
+Air temperature [K],297.1,303.5
+Process temperature [K],307.8,312.5

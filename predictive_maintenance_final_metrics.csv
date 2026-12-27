@@ -1,0 +1,6 @@
+Metric,Value
+Threshold,0.45
+Recall,0.75
+Precision,0.8947368421052632
+F1 Score,0.816
+ROC-AUC,0.9716767141639263
